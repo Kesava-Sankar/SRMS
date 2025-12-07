@@ -1,0 +1,2 @@
+# SRMS
+This code explains about STUDENT RECORD MANAGEMENT SYSTEM
